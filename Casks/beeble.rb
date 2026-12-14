@@ -1,6 +1,6 @@
 cask "beeble" do
-  version "0.8.0"
-  sha256 "b5bfa281865f3b1b132a4cb4b8d2c5fa2623c245e419daf91f217f95ec902235"
+  version "0.9.0"
+  sha256 "6cdfd067d7da737e4119d5c32d488fbde948b55f89a93ff2ddbaa6fdacf19d84"
 
   url "https://beeble.dev/dl/Beeble-#{version}.zip"
   name "Beeble"
